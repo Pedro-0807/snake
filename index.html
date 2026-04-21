@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>贪吃蛇</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <h1 class="title">贪吃蛇</h1>
+
+    <div class="hud">
+      <div class="hud-item">得分 <span id="score">0</span></div>
+      <div class="hud-item">最高 <span id="best">0</span></div>
+      <div class="hud-item">等级 <span id="level">1</span></div>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="cvs" width="400" height="400"></canvas>
+      <div id="overlay" class="overlay">
+        <p id="overlayTitle">贪吃蛇</p>
+        <p id="overlayMsg">按 空格 / Enter 开始</p>
+        <button id="startBtn">开始游戏</button>
+      </div>
+    </div>
+
+    <p class="hint">方向键 / WASD 控制 &nbsp;·&nbsp; 空格 暂停</p>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
